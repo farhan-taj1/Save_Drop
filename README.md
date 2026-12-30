@@ -47,7 +47,7 @@ SaveDrops/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SaveDrops.git
+git clone https://github.com/farhan-taj1/Save_Drop.git
 ```
 
 ### 2. Open the project directory
