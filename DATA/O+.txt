@@ -1,0 +1,40 @@
+
+Blood group   : O+
+Name          : Mahmudul Chowdhury
+Address       : Mirpur-10
+Gender        : Male
+Age           : 29
+Contact No.   : 01982647390
+Validation    : 5 months
+
+Blood group   : O+
+Name          : Sadia Afrin
+Address       : Mirpur-11
+Gender        : Female
+Age           : 21
+Contact No.   : 01793647281
+Validation    : 3 months
+
+Blood group   : O+
+Name          : Arifin Chowdhury
+Address       : Mirpur-1
+Gender        : Male
+Age           : 25
+Contact No.   : 01864739201
+Validation    : 8 months
+
+Blood group   : O+
+Name          : Nusrat Jahan
+Address       : Mirpur-6
+Gender        : Female
+Age           : 27
+Contact No.   : 01598347265
+Validation    : 2 months
+
+Blood group   : O+
+Name          : Khaled Mahmud
+Address       : Mirpur-13
+Gender        : Male
+Age           : 31
+Contact No.   : 01683475920
+Validation    : 10 months
